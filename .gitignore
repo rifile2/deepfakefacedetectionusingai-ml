@@ -1,0 +1,28 @@
+# Dataset
+dataset/
+1000-videos-split/
+*.mp4
+*.zip
+
+# Models
+models/
+*.h5
+*.keras
+*.pth
+*.pt
+*.onnx
+*.safetensors
+
+# Python
+venv/
+.venv/
+__pycache__/
+
+# Secrets
+firebase_key.json
+.env
+**/secrets.toml
+
+# IDE
+.idea/
+.vscode/
